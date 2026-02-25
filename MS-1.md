@@ -17,7 +17,21 @@ public outputs: 0
 wires: 2732751
 labels: 6067860
 
-
+Header: {"alg":"ES256"}
+Body: {"_sd":["Vepwtqzt_NThWMcIrnN7n0_cq7Ho9O3Oq2iX9qreLQA","YWzSvbPp-4D0Khprj-mqj2o8BIAs8l_dy3phyK6rLnE","a-TYumdx8NEw_Wuk3x2DIvhZEVw73tFiLOYA-ryHGDI"],"sub":"6c5c0a49-b589-431d-bae7-219122a9ec2c","birthdate":"1940-01-01","given_name":"foobar","foo":"bar","baz":{"_sd":["N1cNuW1LEHWmYGB9gDR5BD2nlE1eyJ7F7nssQXJFpro","fMhAPlF2TellynH-D7BljLBzZta5KXyhKK5CX9ZDvYA"],"hello":"world"},"_sd_alg":"sha-256","iss":"https://example.com/issuer","iat":1683000000,"exp":1883000000}
+----------------------------------------------------------------------------------------------------
+Found always-disclosed value for given_name
+Loading zkey ...
+INFO: ZKey loading finished 2.330 seconds
+INFO: Input preparation finished 0.000 seconds
+INFO: Generating witness ...
+INFO: Witness generation finished 144.501 seconds
+INFO: Generating proof ...
+INFO: Proof generation finished 35.301 seconds
+INFO: Verifying proof ...
+INFO: Proof verification finished 0.001 seconds
+Value (from pub_input): "foobar"
+Proof is valid
 ```
 
 ### BN254 without Hash+Signature verification
