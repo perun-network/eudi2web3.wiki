@@ -5,7 +5,7 @@ Report on zk-SNARKs for EUDI Credentials for Interoperability with Cardano: [eud
 All measurements have been made on a Lenovo Thinkpad P15s:
 - CPU: i7-10610U CPU @ 1.80GHz, 4 cores, 8 threads
 
-### BN254 with Hash+Signature verification
+### BN254
 ```
 $ make bn254 && cargo run --release
 
