@@ -1,7 +1,12 @@
 # EUDI2web3 / EUDI4Cardano
+
+## Research Report (Output A)
+
 Report on zk-SNARKs for EUDI Credentials for Interoperability with Cardano: [eudi4cardano_report.pdf](https://github.com/user-attachments/files/25548071/eudi4cardano_report.pdf)
 
-## PoC Circuit prover times
+## PoC Implementation timing measurements (Output B)
+
+### PoC Circuit prover times
 All measurements have been made on a Lenovo Thinkpad P15s:
 - CPU: i7-10610U CPU @ 1.80GHz, 4 cores, 8 threads
 
