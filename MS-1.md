@@ -4,6 +4,34 @@
 
 Report on zk-SNARKs for EUDI Credentials for Interoperability with Cardano: [eudi4cardano_report.pdf](https://github.com/user-attachments/files/25548071/eudi4cardano_report.pdf)
 
+### Comparison table and summary
+
+## Comparison of zk-SNARK Backends for EUDI Credential Proofs on Cardano
+
+| Criterion | Groth16 | Plonky2 | Ligero / Ligero-based |
+|---|---|---|---|
+| **Proof size** | Constant-size, ideal | Larger (polylogarithmic) | Largest (roughly grows with square root of circuit size) |
+| **Verifier cost** | Very low | Higher than Groth16 | Highest among the three |
+| **Prover cost** | Moderately high | Moderately high, but favorable regarding recursion | Can be favorable when using tailored ECDSA/SHA-256 constructions |
+| **Trusted setup** | Yes, circuit-specific | No, transparent | No, transparent |
+| **Tooling maturity** | High, mature ecosystem | Moderate | Lower / less mature |
+| **Suitability for on-chain verification (Plutus)** | Best fit | Possible, but less efficient regarding expensive verification | Less suitable, expensive verification |
+| **Overall fit for EUDI + Cardano** | **Recommended default choice** | Alternative when transparent setup or recursion is required | Interesting for specialized prover optimizations, but currently less practical |
+
+## Summary
+
+For the EUDI4Cardano setting, **Groth16 is the most practical default choice** because it provides:
+
+- constant-size proofs
+- the lowest verifier complexity
+- the best fit for on-chain verification in Plutus smart contracts
+- mature tooling and engineering support
+
+**Plonky2** becomes attractive when **transparent setup** or **recursion** is a strict requirement, but its larger proofs and higher verifier costs make it less suitable for on-chain validation.
+
+**Ligero-based constructions** are interesting because they can improve prover performance for specialized ECDSA/SHA-256 constructions, but their higher verification overhead and lower tooling maturity currently limit their applicability in this setting.
+
+
 ## PoC Implementation timing measurements (Output B)
 
 ### PoC Circuit prover times
