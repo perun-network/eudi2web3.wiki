@@ -7,6 +7,8 @@ The Plutus smart contract ([eudi2web3_demo.ak](https://github.com/perun-network/
 
 The demo website is deployed at https://eudi2web3.erdstall.dev/ (note that this deployment will not accept large credentials, skips signature verification for faster iteration cycles and may break during further development as it is our staging environment.
 
+We have skipped the "trusted endorser signature" variant described in [Milestone 2](https://milestones.projectcatalyst.io/projects/1400052/milestones/2) and have already done zk proof verification described in [Milestone 3](https://milestones.projectcatalyst.io/projects/1400052/milestones/3).
+
 ## Evidence of completion
 - Repository: https://github.com/perun-network/eudi2web3/tree/v0.2.0
 - It can be locally executed, but preparation of key material can take multiple days (especially for bls). [Documentation](https://github.com/perun-network/eudi2web3/wiki/Protocol)
