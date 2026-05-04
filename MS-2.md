@@ -9,7 +9,7 @@ The demo website is deployed at https://eudi2web3.erdstall.dev/ (note that this 
 
 ## Evidence of completion
 - Repository: https://github.com/perun-network/eudi2web3/tree/v0.2.0
-- It can be locally executed, but preparation of key material can take multiple days (especially for bls).
+- It can be locally executed, but preparation of key material can take multiple days (especially for bls). [Documentation](https://github.com/perun-network/eudi2web3/wiki/Protocol)
 - Testing and Demo on the public testnet:
   - Script: https://preview.cexplorer.io/script/015180f140c3914f852291531e1f731d1cdb1d2466a7fb655db4903c?tab=uses
   - Deployment: https://preview.cexplorer.io/tx/f5ad1518a7c44bad120c42cf5e9b1d0d5248399d7185eb13849facae00723509
@@ -18,3 +18,4 @@ The demo website is deployed at https://eudi2web3.erdstall.dev/ (note that this 
   - #3: https://preview.cexplorer.io/tx/fb881ec0e9a91bc1d8345d645ee787fdb6acae99d8a951ab88363c36de8376a5
   - #4: https://preview.cexplorer.io/tx/c5c4bede21ceb13d0342f094d904a346691ceaf81995254134b66a6cb64cbf73
   - #5: https://preview.cexplorer.io/tx/4af9643b19a6705217dd70daf7469915bb0455d02ec6ca503386ae4bb0fec5c5
+- Documentation of protocol steps: https://github.com/perun-network/eudi2web3/wiki/Protocol
