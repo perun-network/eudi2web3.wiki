@@ -21,3 +21,4 @@ We have skipped the "trusted endorser signature" variant described in [Milestone
   - #4: https://preview.cexplorer.io/tx/c5c4bede21ceb13d0342f094d904a346691ceaf81995254134b66a6cb64cbf73
   - #5: https://preview.cexplorer.io/tx/4af9643b19a6705217dd70daf7469915bb0455d02ec6ca503386ae4bb0fec5c5
 - Documentation of protocol steps: https://github.com/perun-network/eudi2web3/wiki/Protocol
+- Demo Video: https://youtu.be/lYt0WrXWlaE
