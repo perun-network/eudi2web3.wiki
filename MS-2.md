@@ -3,7 +3,7 @@ Commit/Tag: https://github.com/perun-network/eudi2web3/tree/v0.2.0
 
 We've implemented the OpenID flow (and front-end website) to receive a Credential VP, verify it in the zk-circuit from MS 1 (which was initially planned for MS 3) and forward the resulting proof (which contains only the extracted claim and is not link-able to other uses of the Credential to the smart contract.
 
-The Plutus smart contract ([eudi2web3_demo.ak](https://github.com/perun-network/eudi2web3/blob/master/verifier/cardano/validators/eudi2web3_demo.ak)) verifies the zk-proof (also initially planned for MS 3) and demonstrates this by unlocking locked funds. It was tested and deployed on the preview testnet ([deployment transaction](https://preview.cexplorer.io/tx/f5ad1518a7c44bad120c42cf5e9b1d0d5248399d7185eb13849facae00723509)).
+The Plutus smart contract ([eudi2web3_demo.ak](https://github.com/perun-network/eudi2web3/blob/v0.2.0/verifier/cardano/validators/eudi2web3_demo.ak)) verifies the zk-proof (also initially planned for MS 3) and demonstrates this by unlocking locked funds. It was tested and deployed on the preview testnet ([deployment transaction](https://preview.cexplorer.io/tx/f5ad1518a7c44bad120c42cf5e9b1d0d5248399d7185eb13849facae00723509)).
 
 The demo website is deployed at https://eudi2web3.erdstall.dev/ (note that this deployment will not accept large credentials, skips signature verification for faster iteration cycles and may break during further development as it is our staging environment.
 
