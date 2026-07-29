@@ -35,7 +35,8 @@ A Thinkpad P15s:
 - CPU: 4 Cores, 8 Threads, 1800 MHz, 8192 KB cache
 - RAM: 32 GB
 
-A more powerful VM:
+server: A more powerful VM:
+- CPU: Xeon(R) Gold 5120
 - CPU (as presented to the VM): Common KVM processor
 - CPU: 14 Cores, 2200 MHz, 16384 KB cache
 - RAM: 64 GB
