@@ -12,9 +12,10 @@ The demo website is available at https://eudi2web3.erdstall.dev/. This deploymen
     - Deployment for `bls12-381/small.1`: https://preprod.cardanoscan.io/transaction/4d6b04f057b0894fa6ab1796b899884ad807523edad29ae27ce584845bbd5410?tab=utxo
     - #1: https://preprod.cardanoscan.io/transaction/36b8121e146d38f81f962e34e9b70a4cc73ee3f6b08346fd098c85ea3b47c65b
     - #2: https://preprod.cardanoscan.io/transaction/c681803915222ee3d91a13b50a975e61a623e57371be44b79987077d2302ea63
+    - #3: https://preprod.cardanoscan.io/transaction/262c88c733b9f0575fb40d941ea0aac1d84858646ea9bc477cfd1aaacbeccc9a
+    - #4: https://preprod.cardanoscan.io/transaction/92f1bec268470e3c6a61268968cef3811da447cdce5cb22e8e1aeb9dd71a2f88
+    - #5 (in Video): https://preprod.cardanoscan.io/transaction/eb320ea8b2e5040f88288e2a704eb4e589ecf6ccb322c80d42d47136e55685bb
 - The script has a size of 1,384 Bytes, with the ex-units: mem=82561 steps=2414681297
-
-We are currently unable to generate additional credentials because of an issue in the EUDI Reference Wallet (likely introduced after internal changes to the wallet or issuer). As a result, we cannot currently record an updated end-to-end demonstration video. This issue affects credential issuance only and is external to this project. Previously captured credentials remain usable for automated testing, and the transactions above demonstrate successful end-to-end operation.
 
 ## Performance measurements
 Proving time is primarily determined by two factors: the proving backend (we are currently limited to snarkjs for bls12-381) and the single-threaded, automatically generated witness generation, which accounts for a significant portion of the runtime.
