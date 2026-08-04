@@ -3,9 +3,19 @@ Commit/Tag: https://github.com/perun-network/eudi2web3/tree/v0.3.0
 
 We completed the zk-circuit and the verification work started in MS2. Proofs are now generated server-side, bound to a user-specified Cardano address, and submitted to the Plutus smart contract for on-chain verification. The resulting on-chain usage remains unlinkable, while binding proofs to an address prevents an observer from reusing a proof extracted from on-chain data.
 
-The Plutus smart contract ([eudi2web3_demo.ak](https://github.com/perun-network/eudi2web3/blob/v0.2.0/verifier/cardano/validators/eudi2web3_demo.ak)) verifies the zk-proof before unlocking the protected UTxO, demonstrating successful on-chain verification. It was tested and deployed on the preprod testnet ([deployment transaction](https://preprod.cardanoscan.io/transaction/4d6b04f057b0894fa6ab1796b899884ad807523edad29ae27ce584845bbd5410?tab=utxo)).
+The Plutus smart contract ([eudi2web3_demo.ak](https://github.com/perun-network/eudi2web3/blob/v0.3.0/verifier/cardano/validators/eudi2web3_demo.ak)) verifies the zk-proof before unlocking the protected UTxO, demonstrating successful on-chain verification. It was tested and deployed on the preprod testnet ([deployment transaction](https://preprod.cardanoscan.io/transaction/4d6b04f057b0894fa6ab1796b899884ad807523edad29ae27ce584845bbd5410?tab=utxo)).
 
 The demo website is available at https://eudi2web3.erdstall.dev/. This deployment serves as our staging environment and therefore may change during ongoing development. It supports selecting different circuit sizes and curves; however, only the `small (bls12-381, 1 contribution)` configuration is currently deployed on-chain. Other configurations can generate proofs but cannot publish transactions because the corresponding verifier contracts are not deployed.
+
+The originally planned minimal CLI demonstrator was replaced by the web-based demonstrator. It provides the same end-to-end credential request, proof generation, local verification, and Cardano Preprod submission workflow while making each step directly accessible to reviewers.
+
+## Scope and limitations
+
+- Credential revocation is not checked.
+- Issuer metadata validation is omitted.
+- Issuer certificate-chain trust is handled outside the zk-circuit.
+- Only the `small (bls12-381, 1 contribution)` verifier configuration is currently deployed on-chain.
+- The web-based demonstrator replaces the originally planned minimal CLI application.
 
 ## Evidence of completion
 - Testing and Demo on the Preprod testnet:
@@ -16,6 +26,10 @@ The demo website is available at https://eudi2web3.erdstall.dev/. This deploymen
     - #4: https://preprod.cardanoscan.io/transaction/92f1bec268470e3c6a61268968cef3811da447cdce5cb22e8e1aeb9dd71a2f88
     - #5 (in video): https://preprod.cardanoscan.io/transaction/eb320ea8b2e5040f88288e2a704eb4e589ecf6ccb322c80d42d47136e55685bb
 - The script has a size of 1,384 Bytes, with the ex-units: mem=82561 steps=2414681297
+
+### Negative verification behavior
+
+Negative on-chain transaction hashes are not applicable to the normal workflow. Every generated proof is [verified locally before submission](https://github.com/perun-network/eudi2web3/blob/v0.3.0/src/lib.rs#L863-L896); an invalid proof is rejected and no transaction is created. If a manipulated proof, claim value, or address binding is submitted outside the normal workflow, the Plutus validator reconstructs the public inputs and [`groth_verify` fails](https://github.com/perun-network/eudi2web3/blob/v0.3.0/verifier/cardano/validators/eudi2web3_demo.ak#L25-L45), causing script validation to fail. Consequently, no successful verification transaction exists for such negative cases.
 
 ## Performance measurements
 Proving time is primarily determined by two factors: the proving backend (we are currently limited to snarkjs for bls12-381) and the single-threaded, automatically generated witness generation, which accounts for a significant portion of the runtime.
