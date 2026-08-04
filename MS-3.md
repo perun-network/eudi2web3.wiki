@@ -14,7 +14,7 @@ The demo website is available at https://eudi2web3.erdstall.dev/. This deploymen
     - #2: https://preprod.cardanoscan.io/transaction/c681803915222ee3d91a13b50a975e61a623e57371be44b79987077d2302ea63
     - #3: https://preprod.cardanoscan.io/transaction/262c88c733b9f0575fb40d941ea0aac1d84858646ea9bc477cfd1aaacbeccc9a
     - #4: https://preprod.cardanoscan.io/transaction/92f1bec268470e3c6a61268968cef3811da447cdce5cb22e8e1aeb9dd71a2f88
-    - #5 (in Video): https://preprod.cardanoscan.io/transaction/eb320ea8b2e5040f88288e2a704eb4e589ecf6ccb322c80d42d47136e55685bb
+    - #5 (in video): https://preprod.cardanoscan.io/transaction/eb320ea8b2e5040f88288e2a704eb4e589ecf6ccb322c80d42d47136e55685bb
 - The script has a size of 1,384 Bytes, with the ex-units: mem=82561 steps=2414681297
 
 ## Performance measurements
