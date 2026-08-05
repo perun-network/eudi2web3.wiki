@@ -1,5 +1,5 @@
 # EUDI2web3 / EUDI4Cardano - MS 3
-Commit/Tag: https://github.com/perun-network/eudi2web3/tree/v0.3.0
+Commit/Tag: https://github.com/perun-network/eudi2web3/tree/v0.3.1
 
 We completed the zk-circuit and the verification work started in MS2. Proofs are now generated server-side, bound to a user-specified Cardano address, and submitted to the Plutus smart contract for on-chain verification. The resulting on-chain usage remains unlinkable, while binding proofs to an address prevents an observer from reusing a proof extracted from on-chain data.
 
